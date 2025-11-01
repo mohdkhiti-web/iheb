@@ -1,0 +1,1 @@
+[{"hash":"72rtr7","mediaQuery":"(min-width: 1200px)"},{"hash":"1vtw00b","mediaQuery":"(min-width: 810px) and (max-width: 1199.98px)"},{"hash":"z2wetc","mediaQuery":"(max-width: 809.98px)"}]
